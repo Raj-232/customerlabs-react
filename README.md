@@ -24,21 +24,11 @@ npm install
 ```
 
 ### 2. Configure Webhook URL
-1. Visit https://webhook.site/ to get your unique webhook URL
-2. Open `src/components/SegmentModal.jsx`
-3. Replace the webhook path on line 60:
-   ```javascript
-   const webhookPath = '/b32df089-720a-4f23-9ec8-f8ce98ff170e'
-   ```
-   With your actual webhook path (the part after webhook.site/):
-   ```javascript
-   const webhookPath = '/your-actual-unique-url'
-   ```
+# env
+```bash
+VITE_WEBHOOK=https://webhook.site/b32df089-720a-4f23-9ec8-f8ce98ff170e
+```
 
-**Note:** The application uses `no-cors` mode to handle CORS issues. This means:
-- The request will be sent successfully to webhook.site
-- You won't get response status codes (which is fine for webhooks)
-- The data will be received at your webhook URL
 
 ### 3. Run the Application
 ```bash
